@@ -12,4 +12,4 @@ A origem do nome é a junção de duas palavras stolen (roubado) e key (chave) =
 A stokey pode se tornar uma comunidade, um passo a passo ou apenas um log do caminho completo que fiz. Espero poder reunir outras pessoas que possuam o mesmo interesse em cyber segurança e queiram ter conteúdo de qualidade para consumir, questionar e ensinar.
 
 ## O que espero?
-Errar, aprender e alcançar o primeiro bounty.
+Errar, aprender e alcançar o primeiro bounty. Creio que fazendo isso de forma pública e com ajuda de mais pessoas com os mesmos interesses seja algo mais vantajoso.
